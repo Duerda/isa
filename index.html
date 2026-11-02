@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fafafa">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<title>Dra. Izabella Rebello | Médica – Saúde e Performance</title>
+<meta name="description" content="Dra. Izabella Rebello, médica. Emagrecimento, composição corporal, hipertrofia e performance esportiva. Atendimento em Teresópolis, Rio de Janeiro e online.">
+<style>
+/* SÍMBOLO DO SITE: um arco (a porta, o acolhimento) atravessado por uma linha ondulada (movimento, tempo).
+   Letras grossas e grandes, formas que fluem, tudo em tons de cinza. */
+:root{
+  --semfoto:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAKACAAAAAApppb/AAAvE0lEQVR42u2d13sc152mz6nqnCMaOQciMIAgKVKkSFuULEtay/aOw6THz9zs/kV774vZ9dgzO9LKli1LGjGJlEiKOSJHInYDaHQOVXX2QrKE6qoOBaDR3eD33kkEGl93vf07oc45RRkBoHJw+AgABAQQEAAICCAgABAQQEAAICCAgABAQAABAYCAAAICAAEBBAQAAgIICAAEBBAQAAgIICAAEBBAQAAgIICAAEBAAAEBgIAAAgIAAQEEBAACAggIICAAEBBAQAAgIICAAEBAAAEBgIAAAgIAAQEEBAACAggIAAQEEBAACAggIAAQEEBAACAggIAAQEAAAQGAgAACAgABAQQEAAICCAgABAQQEAAICCAggIAAQEAAAQGAgAACAgABAQQEAAICCAgABAQQEAAICCAgABAQQEAAICCAgABAQAABAYCAAAICAAEBBAQAAgIICAAEBBAQAAgIICAAEBBAQAABAYCAAAICAAEBBAQAAgIICAAEBBAQAAgIICAAEBBAQAAgIICAAEBAAAEBgIAAAgIAAQEEBAACAggIAAQEEBAACAggIAAQEEBAACAggIAAQEAAAQEEBAACAggIAAQEEBAACAggIAAQEEBAACAggIAAQEAAAQGAgAACAgABAQQEAAICCAgABAQQEAAICCAgABAQQEAAICCAgABAQAABAYCAAAICAAEBBAQQEAAICCAgABAQQEAAICCAgABAQAABAYCA4OChO1hvh+X8N8UVrnIow2cAUAH3pvaxVEr2faI6g4GWUge1fwuptpeiu3xne/uKqIB7bt83lyNx83ps+/81dgz1O769iLQ6IoIDWQFp+sWGIJHIRx+Gt19z8+C5VR+hFq/HUuCXpUgonNH6By1et1Xl/wurKxnlV5oanAH7Dt9aZn0prfK/7c0OHhWwStpeKSst/ceNmEiyy0uC7M05fR4D4drOnO3kdTxVrUGMxe5eu7+u8Y/y7WcvdCkMkKT1jz5eF5RTDf6jbw/oOF5zEWRicv3G/1tW+b2+vx+26w9CUa39CkjJ6pcLwUuPk0zZNQqHCSGkfnmy0XbsqEn995duX/lqLKr1j06mWltMOQJIialrf74VkZQ/7poLDjQNtWt+b9L47dkH1zZV/mWObIw0miFg5etfIhR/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");
+  --serif:"Fraunces","Playfair Display",Georgia,serif;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+  --texto:#222;--suave:#6e6e6e;--linha:#d6d6d6;--alt:#ededec;--largura:1100px;
+  --icone:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='24' viewBox='0 0 18 24'%3E%3Cg fill='none' stroke='%23222' stroke-width='1.7' stroke-linecap='round'%3E%3Cpath d='M1.5 22.5V9a7.5 7.5 0 0 1 15 0v13.5'/%3E%3Cpath d='M1.5 16c2.5-3 4.5 3 7.5 0s5-3 7.5 0'/%3E%3C/g%3E%3C/svg%3E");
+  --onda:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='16' viewBox='0 0 96 16'%3E%3Cpath d='M3 8c8-10 15 10 23 0s15 10 23 0 15 10 23 0 15 6 21 0' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+  --alt-topo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90' preserveAspectRatio='none'%3E%3Cpath d='M0 90V50C200 -8 420 100 720 46S1180 -6 1440 50V90Z' fill='%23ededec'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:400;color:var(--texto);background:#fafafa;line-height:1.7;font-size:19px;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid #222;outline-offset:4px}
+.container{max-width:var(--largura);margin:0 auto;padding:0 28px;position:relative}
+section{padding:100px 0}
+section.alt{background:var(--alt);position:relative;margin:90px 0;padding:80px 0}
+section.alt::before,section.alt::after{content:"";position:absolute;left:0;right:0;height:90px;background:var(--alt-topo) center/100% 100% no-repeat;pointer-events:none}
+section.alt::before{top:-89px}
+section.alt::after{bottom:-89px;transform:scaleY(-1)}
+h1,h2,h3,summary{font-family:var(--serif);font-weight:700;line-height:1.08;hyphens:auto;overflow-wrap:break-word}
+h1{font-size:clamp(1.9rem,4.8vw,4rem);letter-spacing:-.02em;margin-bottom:30px}
+h2{font-size:clamp(1.9rem,4.8vw,3.5rem);letter-spacing:-.02em;margin-bottom:46px}
+h2::after{content:"";display:block;width:96px;height:16px;margin-top:20px;background:var(--onda) no-repeat}
+h3{font-size:1.7rem;font-weight:600;margin-bottom:12px;line-height:1.15;letter-spacing:-.01em}
+p{margin-bottom:20px;max-width:54ch;font-size:1.05rem}
+.suave{color:var(--suave)}
+
+/* BOTÕES */
+.btn{display:inline-block;padding:17px 42px;border:2px solid #222;border-radius:999px;text-decoration:none;font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:.03em;cursor:pointer;background:transparent;color:#222;transition:background .35s,color .35s,transform .35s;text-align:center}
+.btn.principal{background:#222;color:#fff}
+.btn:hover{background:#222;color:#fff;transform:translateY(-3px)}
+.btn.principal:hover{background:transparent;color:#222}
+.botoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+
+/* CABEÇALHO + LOGO */
+header{background:rgba(250,250,250,.94);backdrop-filter:blur(8px);position:sticky;top:0;z-index:20;border-bottom:2px solid #222}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:96px;gap:16px}
+.marca{display:flex;align-items:center;gap:16px}
+.logo{text-decoration:none;font-family:var(--serif);font-weight:700;font-size:1.5rem;line-height:1.1;letter-spacing:-.01em}
+.logo-slot{width:64px;height:64px;border-radius:50%;flex:none;font-size:.7rem;letter-spacing:.14em}
+.logo-slot img{object-fit:contain;padding:6px}
+nav ul{display:flex;gap:10px;list-style:none;align-items:center}
+nav a{text-decoration:none;font-size:1rem;font-weight:500;padding:9px 18px;border-radius:999px;display:inline-block;transition:background .3s}
+nav a:hover{background:#e6e6e5}
+nav a.ativo{background:#222;color:#fff}
+nav a.btn{padding:9px 24px;border:2px solid #222}
+.menu-btn{display:none;background:none;border:2px solid #222;border-radius:999px;padding:9px 22px;font-size:1rem;font-weight:500;cursor:pointer;font-family:var(--sans)}
+
+/* FOTOS */
+.foto{position:relative;background:#fff var(--semfoto) center/cover no-repeat;border:1px solid #d8d8d8;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--suave);font-size:.9rem;overflow:hidden;cursor:pointer;width:100%;line-height:1.6}
+.foto span{display:none}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foto.tem-img{border-color:transparent}
+.foto.tem-img span{display:none}
+.foto input{display:none}
+section.alt .foto{background-color:#fff}
+.r-retrato{aspect-ratio:4/5;border-radius:999px 999px 18px 18px}
+.r-paisagem{aspect-ratio:3/2;border-radius:50%}
+.r-folha{aspect-ratio:3/2;border-radius:260px 14px 260px 14px}
+
+/* RETRATO: arcos + SELO */
+.moldura{position:relative;margin:34px 34px 56px}
+.moldura::before,.moldura::after{content:"";position:absolute;border:2px solid #222;border-radius:999px 999px 18px 18px;pointer-events:none}
+.moldura::before{inset:-16px;opacity:.55}
+.moldura::after{inset:-32px;opacity:.2}
+.moldura .foto{position:relative;z-index:1;box-shadow:0 44px 70px -40px rgba(0,0,0,.35)}
+
+/* TRAÇO: linhas grossas que se desenham */
+.traco{position:absolute;left:0;bottom:0;width:100%;height:190px;z-index:0;pointer-events:none}
+.traco path{fill:none;stroke:#222;stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 3.8s ease-out}
+.traco path+path{opacity:.25;transition-duration:4.8s}
+.traco.vis path{stroke-dashoffset:0}
+
+/* LAYOUTS */
+.dois{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center}
+.hero{padding:70px 0 210px;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;right:-8%;top:-8%;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle,#e4e4e3 0%,rgba(250,250,250,0) 66%);pointer-events:none}
+.hero .dois>*{position:relative;z-index:1}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.grade.dois-col{grid-template-columns:repeat(2,1fr)}
+
+/* CARTÕES EM ARCO */
+.item{position:relative;background:#fff;border:2px solid #222;border-radius:180px 180px 36px 36px;padding:86px 30px 38px;transition:transform .4s}
+.item:hover{transform:translateY(-6px)}
+.item:has(.icone){padding-top:42px}
+.item:has(.foto){padding-top:30px;border-radius:36px}
+.item p{margin:0;font-size:1.02rem;color:#444}
+.item .foto{margin-bottom:26px}
+.item .botoes{margin-top:26px}
+.item .btn{padding:14px 26px;font-size:.95rem}
+.icone{width:60px;height:60px;margin:0 auto 18px}
+.passos{counter-reset:p;display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
+.passo{position:relative}
+.passo::before{counter-increment:p;content:counter(p);display:flex;align-items:center;justify-content:center;width:58px;height:58px;border:2px solid #222;border-radius:50%;font-family:var(--serif);font-weight:700;font-size:1.5rem;margin-bottom:20px;background:var(--alt);position:relative;z-index:1}
+.passo:not(:last-child)::after{content:"";position:absolute;top:29px;left:58px;right:-40px;height:2px;background:#222;opacity:.35}
+.passo p{font-size:1.02rem;margin:0;color:#444}
+.credencial{margin-top:36px;padding-top:20px;border-top:2px solid #222;max-width:420px}
+.credencial p{margin:0 0 2px;font-size:1rem}
+.cta-final{text-align:center;position:relative;overflow:hidden;padding:110px 0 230px}
+.cta-final .container{z-index:1}
+.cta-final p{margin-left:auto;margin-right:auto}
+.cta-final h2::after{margin-left:auto;margin-right:auto}
+.cta-final .botoes{justify-content:center}
+.cta-final .botoes+.botoes{margin-top:14px}
+
+/* LISTAS, ROTULOS E CONTATOS */
+.lista{list-style:none;margin:0 0 20px;max-width:58ch}
+.lista li{position:relative;padding:10px 0 10px 28px;border-bottom:1px solid #ddd;font-size:1.02rem;color:#444}
+.lista li::before{content:"";position:absolute;left:3px;top:22px;width:9px;height:9px;border-radius:50%;border:2px solid #222}
+.item p.tag{font-family:var(--serif);font-weight:600;font-size:1.25rem;color:var(--texto);margin-bottom:14px;line-height:1.3}
+.item p.mod{font-family:var(--serif);font-weight:600;font-size:1.2rem;color:var(--texto);margin:24px 0 4px}
+.item .lista{margin:0}
+.contatos{margin:8px 0 0}
+.contatos p{margin:0 auto 6px;font-size:1.1rem}
+.contatos a{text-underline-offset:5px;font-weight:500}
+
+/* PÁGINAS */
+.pagina{display:none}
+.pagina.visivel{display:block}
+.topo-pagina{padding:80px 0 100px}
+
+/* FAQ */
+details{border-bottom:2px solid #222;padding:26px 0}
+details:first-of-type{border-top:2px solid #222}
+summary{cursor:pointer;font-size:1.5rem;list-style:none;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-family:var(--sans);font-weight:300}
+details[open] summary::after{content:"–"}
+details p{margin:14px 0 0}
+
+/* RODAPÉ */
+footer{padding:90px 0;font-size:1rem;color:#444;text-align:center}
+footer p{margin:0 auto 6px;max-width:none}
+
+@media(max-width:860px){
+  body{font-size:18px}
+  .dois,.grade,.grade.dois-col,.passos{grid-template-columns:1fr}
+  .dois{gap:56px}
+  .menu-btn{display:block}
+  nav{position:absolute;top:100%;left:0;right:0;background:#fafafa;border-bottom:2px solid #222;display:none}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;align-items:flex-start;padding:20px 28px 28px;gap:8px}
+  section{padding:66px 0}
+  section.alt{margin:60px 0;padding:50px 0}
+  .passo:not(:last-child)::after{display:none}
+  .moldura{margin:30px 30px 56px;max-width:340px}
+  .hero{padding-bottom:160px}
+  .hero::before{width:420px;height:420px}
+  .item{border-radius:150px 150px 36px 36px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.traco path{transition:none;stroke-dashoffset:0}.btn,.item{transition:none}}
+
+/* ===================== ANIMAÇÕES ===================== */
+.progresso{position:fixed;top:0;left:0;height:3px;width:100%;background:#222;transform-origin:0 50%;transform:scaleX(0);z-index:50}
+body{animation:entrar .9s ease backwards}
+@keyframes entrar{from{opacity:0}to{opacity:1}}
+body.saindo{opacity:0;transition:opacity .38s ease}
+header{transition:box-shadow .5s}
+.nav{transition:min-height .5s cubic-bezier(.2,.7,.2,1)}
+header.compacto .nav{min-height:68px}
+header.compacto{box-shadow:0 14px 30px -26px rgba(0,0,0,.5)}
+
+/* entrada suave dos elementos */
+.js .rev{opacity:0;transform:translateY(36px);filter:blur(7px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.2s cubic-bezier(.16,.84,.24,1),filter 1s;transition-delay:var(--d,0s)}
+.js .rev.on{opacity:1;transform:none;filter:none}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .03em .14em 0;margin-bottom:-.14em}
+.w>span{display:inline-block;overflow-wrap:anywhere;transform:translateY(115%) rotate(5deg);transform-origin:0 100%;transition:transform 1.25s cubic-bezier(.16,.84,.24,1);transition-delay:calc(var(--i)*65ms)}
+h1.on .w>span,h2.on .w>span{transform:none}
+.js h2::after{clip-path:inset(0 100% 0 0);transition:clip-path 1.5s cubic-bezier(.4,.1,.2,1) .7s}
+.js h2.on::after{clip-path:inset(0)}
+.js .moldura.rev::before,.js .moldura.rev::after{transform:scale(.82);opacity:0}
+.moldura::before,.moldura::after{transition:transform 1.6s cubic-bezier(.16,.84,.24,1) .35s,opacity 1.6s ease .35s}
+.moldura .foto{animation:flutua 9s ease-in-out infinite alternate}
+@keyframes flutua{to{transform:translateY(-12px)}}
+
+/* formas fluidas que seguem o mouse e a rolagem */
+.fluido{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.topo-pagina{position:relative}
+.p{position:absolute;transform:translate3d(calc(var(--px,0)*var(--k,0)*1px),calc(var(--py,0)*var(--k,0)*1px + var(--sy,0)*var(--s,0)*1px),0);will-change:transform}
+.p i{display:block;width:100%;height:100%;animation:morfa 16s ease-in-out infinite alternate}
+.p1{right:2%;top:4%;width:clamp(260px,38vw,560px);aspect-ratio:1}
+.p1 i{background:radial-gradient(circle at 35% 35%,#d9d9d8,#ebebea 70%);filter:blur(28px)}
+.p2{right:0;top:8%;width:clamp(300px,42vw,620px);aspect-ratio:1}
+.p2 i{border:2px solid #222;opacity:.15;animation-duration:21s;animation-direction:alternate-reverse}
+.p3{left:-8%;bottom:6%;width:clamp(200px,26vw,380px);aspect-ratio:1}
+.p3 i{background:#e0e0df;filter:blur(40px);opacity:.85;animation-duration:24s}
+@keyframes morfa{0%{border-radius:42% 58% 63% 37%/45% 40% 60% 55%;transform:rotate(0)}50%{border-radius:60% 40% 35% 65%/55% 62% 38% 45%}100%{border-radius:38% 62% 52% 48%/62% 38% 62% 38%;transform:rotate(60deg)}}
+
+/* linha que se desenha com a rolagem */
+.traco path{transition:stroke-dashoffset .7s cubic-bezier(.2,.7,.2,1)}
+.traco path+path{transition-duration:1s}
+
+/* brilho que segue o cursor nos cartões */
+.item::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(280px circle at var(--mx,50%) var(--my,0%),rgba(0,0,0,.075),transparent 70%);opacity:0;transition:opacity .5s;pointer-events:none}
+.item:hover::after{opacity:1}
+.item{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+
+@media(max-width:860px){.p3{display:none}.p1{right:-18%}.p2{right:-20%}}
+@media(prefers-reduced-motion:reduce){
+  body{animation:none}
+  .js .rev{opacity:1;transform:none;filter:none;transition:none}
+  .w>span{transform:none;transition:none}
+  .js h2::after{clip-path:none;transition:none}
+  .p i,.moldura .foto{animation:none}
+  .js .moldura.rev::before{transform:none;opacity:.55}.js .moldura.rev::after{transform:none;opacity:.2}
+}
+
+/* ===================== MOBILE ===================== */
+html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+.btn,.menu-btn,summary,nav a{touch-action:manipulation}
+h1,h2{text-wrap:balance}
+header{padding-top:env(safe-area-inset-top)}
+.container{padding-left:max(28px,env(safe-area-inset-left));padding-right:max(28px,env(safe-area-inset-right))}
+.btn:active{transform:scale(.97)}
+@media(hover:none){
+  .btn:hover{background:transparent;color:#222;transform:none}
+  .btn.principal:hover{background:#222;color:#fff}
+  nav a:hover{background:transparent}
+  .item:hover{transform:none}
+  .item:hover::after{opacity:0}
+}
+@media(max-width:860px){
+  body{font-size:17px;line-height:1.65}
+  .js .rev{filter:none;transform:translateY(24px)}
+  /* cabeçalho compacto */
+  .nav{min-height:72px;gap:12px}
+  header.compacto .nav{min-height:60px}
+  .marca{gap:12px;min-width:0}
+  .logo-slot{width:46px;height:46px}
+  .logo{font-size:1.15rem;line-height:1.15}
+  .menu-btn{min-height:44px;padding:8px 20px}
+  /* menu em tela cheia de largura, com alvos de toque grandes */
+  nav{max-height:calc(100vh - 76px);max-height:calc(100dvh - 76px);overflow-y:auto;box-shadow:0 30px 40px -30px rgba(0,0,0,.35)}
+  nav ul{align-items:stretch;padding:12px max(20px,env(safe-area-inset-left)) 24px;gap:4px}
+  nav a{display:block;padding:15px 18px;font-size:1.1rem}
+  nav a.btn{margin-top:10px;padding:16px 24px;text-align:center}
+  /* espaçamentos */
+  section{padding:56px 0}
+  .topo-pagina{padding:44px 0 56px}
+  .hero{padding:36px 0 150px}
+  .cta-final{padding:72px 0 150px}
+  section.alt{margin:56px 0;padding:44px 0}
+  section.alt::before,section.alt::after{height:48px}
+  section.alt::before{top:-47px}
+  section.alt::after{bottom:-47px}
+  h1{margin-bottom:22px}
+  h2{margin-bottom:32px}
+  h2::after{width:72px;height:12px;margin-top:14px;background-size:72px 12px}
+  .grade{gap:28px}
+  .dois{gap:44px}
+  /* retrato */
+  .moldura{margin:36px 36px 52px;max-width:300px}
+  .moldura::before{inset:-14px}
+  .moldura::after{inset:-28px}
+  /* cartões */
+  .item{border-radius:130px 130px 32px 32px;padding:70px 24px 32px}
+  .item:has(.icone){padding-top:38px}
+  .item:has(.foto){padding-top:24px;border-radius:32px}
+  .item h3{font-size:1.5rem}
+  /* botões: largura total, fáceis de tocar */
+  .botoes{flex-direction:column;align-items:stretch;margin-top:30px}
+  .botoes .btn{width:100%;min-height:52px;padding:15px 22px}
+  .cta-final .botoes{max-width:420px;margin-left:auto;margin-right:auto}
+  /* passos em linha do tempo vertical */
+  .passos{gap:34px}
+  .passo{display:grid;grid-template-columns:58px 1fr;column-gap:18px}
+  .passo::before{grid-row:1/span 2;margin-bottom:0}
+  .passo h3,.passo p{grid-column:2}
+  .passo:not(:last-child)::after{display:block;top:62px;bottom:-30px;left:28px;right:auto;width:2px;height:auto}
+  /* perguntas frequentes */
+  details{padding:20px 0}
+  summary{font-size:1.25rem;padding-right:8px;min-height:44px}
+  footer{padding:60px 0 calc(40px + env(safe-area-inset-bottom))}
+}
+@media(max-width:380px){
+  .logo{font-size:1.05rem}
+  .item{padding-left:20px;padding-right:20px}
+  .moldura{margin-left:32px;margin-right:32px}
+}
+
+/* ===================== MOBILE 2 (ajustes após teste em tela de celular) ===================== */
+@media(max-width:860px){
+  .p2{display:none}
+  .hero{padding:44px 0 120px}
+  .topo-pagina{padding:48px 0 56px}
+  /* Home: título, texto, botões, depois a foto com a identificação da médica */
+  .hero .dois{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .hero .dois>div:first-child{display:contents}
+  .hero h1{order:1}
+  .hero .dois>div>p:nth-of-type(1){order:2}
+  .hero .dois>div>p:nth-of-type(2){order:3}
+  .hero .dois>div>.botoes{order:4;margin-top:10px}
+  .hero .moldura{order:5;width:calc(100% - 72px);max-width:300px;margin:64px auto 64px}
+  .hero .credencial{order:6;max-width:none;margin-top:0;text-align:center}
+  .moldura{width:calc(100% - 72px);max-width:300px;margin-left:auto;margin-right:auto}
+  .item{overflow:hidden}
+}
+@media(max-width:860px){.lista li::before{top:19px}}
+@media(max-width:860px){nav a.btn{display:block;width:100%}}
+
+/* ===================== MOBILE 3: retrato do lado do título ===================== */
+@media(max-width:860px){
+  .hero .dois{display:grid;grid-template-columns:minmax(0,1fr) 132px;column-gap:12px;align-items:start}
+  .hero h1{order:0;grid-column:1;grid-row:1;align-self:center;margin-bottom:0;font-size:clamp(1.25rem,5.6vw,1.9rem)}
+  .hero .moldura{order:0;grid-column:2;grid-row:1;align-self:center;width:104px;max-width:none;margin:14px auto}
+  .hero .moldura::before{inset:-7px}
+  .hero .moldura::after{inset:-14px}
+  .hero .moldura .foto{box-shadow:0 20px 30px -20px rgba(0,0,0,.35)}
+  .hero .dois>div>p:nth-of-type(1){grid-column:1/-1;margin-top:30px}
+  .hero .dois>div>p:nth-of-type(2){grid-column:1/-1}
+  .hero .dois>div>.botoes{grid-column:1/-1}
+  .hero .credencial{grid-column:1/-1;text-align:left;margin-top:30px;max-width:none}
+}
+@media(max-width:380px){
+  .hero .dois{grid-template-columns:minmax(0,1fr) 120px}
+  .hero .moldura{width:92px}
+}
+</style>
+<script>document.documentElement.className+=" js"</script>
+</head>
+<body>
+<div class="progresso" aria-hidden="true"></div>
+
+<header>
+  <div class="container nav">
+    <div class="marca">
+      <!-- LOGOTIPO: clique para visualizar. Para fixar, troque por <div class="foto logo-slot tem-img"><img src="logo.png" alt="Logotipo"></div> -->
+      <label title="Clique para trocar a imagem" class="foto logo-slot" data-foto="logotipo"><span>LOGO</span><input type="file" accept="image/*"></label>
+      <a class="logo" href="index.html">Dra. Izabella Rebello</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">Menu</button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html" data-link="home">Início</a></li>
+        <li><a href="sobre-e-atuacao.html" data-link="sobre-e-atuacao">Sobre e atuação</a></li>
+        <li><a href="atendimento-e-planos.html" data-link="atendimento-e-planos">Atendimento e planos</a></li>
+        <li><a href="contato.html" data-link="contato">Contato</a></li>
+        <li><a class="btn principal" href="#" data-whatsapp>Agendar</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="pagina visivel" id="home">
+
+  <section class="hero"><svg class="traco" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 100C170 20 330 140 560 85S900 15 1100 80 1330 125 1440 45"/><path pathLength="1" d="M0 125C200 55 360 150 590 105S930 45 1130 105 1340 140 1440 80"/></svg>
+    <div class="container dois">
+      <div>
+        <h1>Saúde e performance começam com um cuidado individualizado.</h1>
+        <p>Cada pessoa tem uma história, uma rotina e objetivos diferentes. Por isso, acredito em uma abordagem médica que considera você por inteiro, integrando saúde, composição corporal, alimentação e atividade física.</p>
+        <p>Seja para melhorar sua qualidade de vida, cuidar do corpo ou desenvolver sua performance, vamos construir uma estratégia que faça sentido para você.</p>
+        <div class="credencial">
+          <p><strong>Dra. Izabella Rebello</strong></p>
+          <p>Médica | CRM-RJ 131009-7</p>
+          <p class="suave">Pós-graduanda em Medicina do Exercício e do Esporte e Nutrologia do Exercício.</p>
+        </div>
+        <div class="botoes">
+          <a class="btn principal" href="#" data-whatsapp>Agendar minha consulta</a>
+          <a class="btn" href="sobre-e-atuacao.html">Conheça meu trabalho</a>
+        </div>
+      </div>
+      <!-- FOTO 1: retrato principal da Dra. Izabella (vertical, 4:5) -->
+      <div class="moldura"><label title="Clique para trocar a imagem" class="foto r-retrato" data-foto="1"><span>FOTO 1<br>Retrato principal (vertical 4:5)<br><small>clique para visualizar uma imagem</small></span><input type="file" accept="image/*"></label></div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container dois">
+      <!-- FOTO 2: foto em atendimento ou retrato secundário -->
+      <label title="Clique para trocar a imagem" class="foto r-folha" data-foto="2"><span>FOTO 2<br>Retrato secundário ou em atendimento (horizontal 3:2)<br><small>clique para visualizar uma imagem</small></span><input type="file" accept="image/*"></label>
+      <div>
+        <h2>Prazer, sou Izabella Rebello!</h2>
+        <p>Sou médica e acredito que cuidar da saúde vai muito além de tratar sintomas ou alcançar um objetivo na balança.</p>
+        <p>Meu propósito é ajudar meus pacientes a desenvolver hábitos mais saudáveis, melhorar sua qualidade de vida e cuidar do corpo de forma individualizada.</p>
+        <p>Durante nossas consultas, quero conhecer sua história, compreender sua rotina e construir com você um caminho possível, respeitando suas necessidades e objetivos.</p>
+        <div class="botoes"><a class="btn" href="sobre-e-atuacao.html">Conheça minha trajetória</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Como posso ajudar você?</h2>
+      <p>Cada objetivo exige um olhar diferente. Meu atendimento considera sua história, seus hábitos e suas necessidades para definir as estratégias mais adequadas.</p>
+      <div class="grade">
+        <div class="item"><h3>Emagrecimento e composição corporal</h3><p>Cuidado individualizado para quem deseja emagrecer, melhorar a composição corporal e desenvolver mudanças sustentáveis.</p></div>
+        <div class="item"><h3>Hipertrofia e desenvolvimento muscular</h3><p>Avaliação dos fatores relacionados ao ganho de massa muscular, considerando alimentação, treinamento, recuperação e saúde.</p></div>
+        <div class="item"><h3>Performance esportiva</h3><p>Acompanhamento médico para atletas e praticantes de atividade física, respeitando as demandas de cada modalidade.</p></div>
+        <div class="item"><h3>Saúde metabólica</h3><p>Avaliação de condições metabólicas e fatores que podem influenciar a saúde, o peso e a qualidade de vida.</p></div>
+        <div class="item"><h3>Recuperação e saúde no esporte</h3><p>Atenção ao sono, à fadiga, à recuperação e às condições clínicas relacionadas à prática esportiva.</p></div>
+        <div class="item"><h3>Alimentação e suplementação</h3><p>Avaliação de hábitos alimentares e da necessidade de suplementação, considerando objetivos e condições individuais.</p></div>
+      </div>
+      <div class="botoes"><a class="btn" href="sobre-e-atuacao.html">Conheça minhas áreas de atuação</a></div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container">
+      <h2>Um olhar completo para você.</h2>
+      <p>Minha consulta é um momento dedicado a conhecer sua história e compreender o que você precisa.</p>
+      <div class="passos">
+        <div class="passo"><h3>Conhecendo você</h3><p>Conversamos sobre seu histórico de saúde, hábitos, alimentação, atividade física e objetivos.</p></div>
+        <div class="passo"><h3>Avaliação individualizada</h3><p>Realizamos uma avaliação clínica e, quando aplicável, da composição corporal, considerando também seus exames.</p></div>
+        <div class="passo"><h3>Planejamento do cuidado</h3><p>Definimos juntos as prioridades e as estratégias terapêuticas adequadas à sua realidade.</p></div>
+        <div class="passo"><h3>Acompanhamento</h3><p>Conforme o plano escolhido, reavaliamos sua evolução e ajustamos as estratégias ao longo do processo.</p></div>
+      </div>
+      <div class="botoes"><a class="btn" href="atendimento-e-planos.html">Saiba mais sobre a consulta</a></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Um cuidado que acompanha seu momento.</h2>
+      <p>Alguns pacientes procuram uma avaliação pontual. Outros desejam um acompanhamento mais próximo, com novas avaliações e ajustes ao longo do tempo.</p>
+      <div class="grade">
+        <div class="item"><h3>Consulta avulsa</h3><p>Uma avaliação médica individualizada para compreender suas necessidades e orientar os próximos passos do seu cuidado.</p></div>
+        <div class="item"><h3>Plano Renova | 60 dias</h3><p>Acompanhamento para quem deseja emagrecer, melhorar a composição corporal e desenvolver hábitos mais saudáveis.</p></div>
+        <div class="item"><h3>Plano Atleta | 90 dias</h3><p>Acompanhamento para atletas e praticantes de atividade física, considerando treinamento, recuperação e objetivos individuais.</p></div>
+      </div>
+      <div class="botoes"><a class="btn" href="atendimento-e-planos.html">Conheça os planos de acompanhamento</a></div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container">
+      <h2>Seu cuidado, onde for melhor para você.</h2>
+      <p>Ofereço consultas presenciais em Teresópolis e no Rio de Janeiro, além do atendimento online.</p>
+      <div class="grade">
+        <div class="item"><h3>Teresópolis, RJ</h3><p>Clínica Allia | Várzea Shopping</p></div>
+        <div class="item"><h3>Rio de Janeiro, RJ</h3><p>Centro Empresarial Barra Plaza</p></div>
+        <div class="item"><h3>Atendimento online</h3><p>Consultas por telemedicina, respeitando as particularidades do atendimento remoto.</p></div>
+      </div>
+      <div class="botoes"><a class="btn" href="contato.html">Ver locais de atendimento</a></div>
+    </div>
+  </section>
+
+  <section class="cta-final"><svg class="traco" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 100C170 20 330 140 560 85S900 15 1100 80 1330 125 1440 45"/><path pathLength="1" d="M0 125C200 55 360 150 590 105S930 45 1130 105 1340 140 1440 80"/></svg>
+    <div class="container">
+      <h2>Vamos cuidar da sua saúde juntos?</h2>
+      <p>Independentemente do seu objetivo, acredito que o cuidado precisa respeitar sua história, suas necessidades e sua realidade.</p>
+      <p>Meu compromisso é oferecer um atendimento próximo, ético e individualizado, para construirmos juntos estratégias que façam sentido para você.</p>
+      <div class="botoes">
+        <a class="btn principal" href="#" data-whatsapp>Agendar minha consulta</a>
+        <a class="btn" href="#" data-whatsapp>Falar pelo WhatsApp</a>
+      </div>
+      <p class="rodape-locais suave" style="margin-top:24px">Teresópolis | Rio de Janeiro | Online</p>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== PÁGINA 2: SOBRE E ATUAÇÃO ===================== -->
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>Dra. Izabella Rebello</strong> | Médica | CRM-RJ 131009-7</p>
+    <p>Teresópolis | Rio de Janeiro | Online</p>
+    <p>© <span id="ano"></span> Dra. Izabella Rebello. Site desenvolvido por Vallore Web.</p>
+  </div>
+</footer>
+
+<script>
+/* ===== CONFIGURAÇÃO ===== */
+// Troque pelo número real, com DDI e DDD, só dígitos. Ex.: 5521999999999
+var WHATSAPP_NUMERO = "5521995201601";
+var WHATSAPP_MENSAGEM = "Olá, Dra. Izabella! Gostaria de agendar uma consulta.";
+
+/* ===== MENU: marca a página atual ===== */
+document.querySelectorAll("[data-link]").forEach(function(a){
+  a.classList.toggle("ativo", a.getAttribute("data-link") === "home");
+});
+
+/* ===== MENU MOBILE ===== */
+document.getElementById("menuBtn").addEventListener("click", function(){
+  var aberto = document.getElementById("menu").classList.toggle("aberto");
+  this.setAttribute("aria-expanded", aberto);
+});
+
+/* ===== WHATSAPP ===== */
+document.querySelectorAll("[data-whatsapp]").forEach(function(a){
+  var msg = a.getAttribute("data-msg") || WHATSAPP_MENSAGEM;
+  a.href = "https://wa.me/" + WHATSAPP_NUMERO + "?text=" + encodeURIComponent(msg);
+  a.target = "_blank"; a.rel = "noopener";
+});
+
+/* ===== PRÉ-VISUALIZAÇÃO DAS FOTOS =====
+   Clique em um espaço de foto para ver como a imagem fica.
+   Para deixar fixo, troque o <label title="Clique para trocar a imagem" class="foto ..."> por:
+   <div class="foto ... tem-img"><img src="caminho/foto.jpg" alt="descrição"></div> */
+document.querySelectorAll(".foto input").forEach(function(input){
+  input.addEventListener("change", function(){
+    var arquivo = input.files[0];
+    if(!arquivo) return;
+    var box = input.parentElement;
+    var leitor = new FileReader();
+    leitor.onload = function(e){
+      var antiga = box.querySelector("img");
+      if(antiga) antiga.remove();
+      var img = document.createElement("img");
+      img.src = e.target.result;
+      img.alt = "Foto " + box.getAttribute("data-foto");
+      box.appendChild(img);
+      box.classList.add("tem-img");
+    };
+    leitor.readAsDataURL(arquivo);
+  });
+});
+
+/* ===== ANÉIS ÚNICOS (cada visita gera um desenho diferente) ===== */
+function aneis(n,r0,step,amp0,ampStep,opFn){
+  var f=[Math.random()*6.28,Math.random()*6.28,Math.random()*6.28],out='';
+  for(var i=0;i<n;i++){
+    var r=r0+i*step,a=amp0+ampStep*i,d='';
+    for(var k=0;k<=120;k++){
+      var t=k/120*6.2832;
+      var rr=r*(1+a*(Math.sin(2*t+f[0]+i*.12)+.6*Math.sin(3*t+f[1]-i*.09)+.4*Math.sin(5*t+f[2]+i*.05)));
+      d+=(k?'L':'M')+(rr*Math.cos(t)).toFixed(1)+' '+(rr*Math.sin(t)).toFixed(1);
+    }
+    out+='<path d="'+d+'Z" fill="none" stroke="#2b2b2b" stroke-width="1" vector-effect="non-scaling-stroke" opacity="'+opFn(i,n).toFixed(2)+'"/>';
+  }
+  return out;
+}
+/* ícones dos planos: 1, 2 ou 3 anéis = tempo de acompanhamento */
+document.querySelectorAll(".item h3").forEach(function(h){
+  var t=h.textContent,n=t.indexOf("avulsa")>-1?1:t.indexOf("Renova")>-1?2:t.indexOf("Atleta")>-1?3:0;
+  if(!n)return;
+  var ic=document.createElement("div");ic.className="icone";
+  ic.innerHTML='<svg viewBox="-30 -30 60 60" aria-hidden="true">'+aneis(n,7,8,.03,0,function(){return .85})+'</svg>';
+  h.parentNode.insertBefore(ic,h);
+});
+
+/* ===== TRAÇO: desenha a linha quando entra na tela ===== */
+document.querySelectorAll(".traco").forEach(function(t){
+  if(!("IntersectionObserver" in window)){t.classList.add("vis");return;}
+  new IntersectionObserver(function(e,o){e.forEach(function(x){if(x.isIntersecting){t.classList.add("vis");o.disconnect();}});},{threshold:.3}).observe(t);
+});
+
+document.getElementById("ano").textContent = new Date().getFullYear();
+
+/* ===================== ANIMAÇÕES (JS) ===================== */
+(function(){
+  var reduz=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  var toque=!matchMedia("(hover:hover)").matches;
+  var vh=function(){return window.innerHeight};
+
+  /* títulos: palavra por palavra */
+  document.querySelectorAll("h1,h2").forEach(function(h){
+    if(h.children.length)return;
+    var t=h.textContent.trim().split(/\s+/),i=0;
+    h.setAttribute("aria-label",h.textContent.trim());
+    h.innerHTML=t.map(function(w){return '<span class="w" aria-hidden="true"><span style="--i:'+(i++)+'">'+w+'</span></span>'}).join(" ");
+  });
+
+  /* entrada dos elementos ao rolar */
+  var alvos=document.querySelectorAll(".container>p,.dois>div>p,.item,.passo,details,.container>.botoes,.dois>div>.botoes,.moldura,.dois>.foto,.credencial,.lista,.contatos");
+  alvos.forEach(function(el){
+    var pai=el.parentNode;pai._n=pai._n||0;
+    el.style.setProperty("--d",(Math.min(pai._n++,6)*.1)+"s");
+    el.classList.add("rev");
+  });
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target;io.unobserve(el);el.classList.add("on");
+      if(el.classList.contains("rev"))setTimeout(function(){el.classList.remove("rev","on")},2400);
+    });
+  },{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+  alvos.forEach(function(el){io.observe(el)});
+  document.querySelectorAll("h1,h2").forEach(function(el){io.observe(el)});
+
+  /* formas fluidas */
+  document.querySelectorAll(".hero,.topo-pagina,.cta-final").forEach(function(sec){
+    var f=document.createElement("div");f.className="fluido";f.setAttribute("aria-hidden","true");
+    f.innerHTML='<div class="p p1" style="--k:-28;--s:.12"><i></i></div><div class="p p2" style="--k:20;--s:-.08"><i></i></div><div class="p p3" style="--k:36;--s:.2"><i></i></div>';
+    sec.insertBefore(f,sec.firstChild);
+  });
+
+  if(reduz)return;
+
+  var root=document.documentElement,header=document.querySelector("header"),barra=document.querySelector(".progresso");
+  var tx=0,ty=0,mx=0,my=0;
+  if(!toque)addEventListener("pointermove",function(e){tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+  var fluidos=document.querySelectorAll(".fluido"),tracos=document.querySelectorAll(".traco");
+  function quadro(){
+    mx+=(tx-mx)*.06;my+=(ty-my)*.06;
+    root.style.setProperty("--px",mx.toFixed(3));root.style.setProperty("--py",my.toFixed(3));
+    var y=window.scrollY,h=vh(),total=root.scrollHeight-h;
+    if(barra)barra.style.transform="scaleX("+(total>0?Math.min(1,y/total):0).toFixed(4)+")";
+    if(header)header.classList.toggle("compacto",y>50);
+    fluidos.forEach(function(f){
+      var r=f.getBoundingClientRect();
+      if(r.bottom<-200||r.top>h+200)return;
+      f.style.setProperty("--sy",(r.top+r.height/2-h/2).toFixed(0));
+    });
+    tracos.forEach(function(t){
+      var r=t.getBoundingClientRect();
+      var p=Math.max(0,Math.min(1,(h-r.top)/(r.height+h*.45)));
+      var ps=t.querySelectorAll("path");
+      ps[0].style.strokeDashoffset=(1-p).toFixed(3);
+      if(ps[1])ps[1].style.strokeDashoffset=(1-Math.max(0,p-.1)/.9).toFixed(3);
+    });
+    requestAnimationFrame(quadro);
+  }
+  requestAnimationFrame(quadro);
+
+  if(!toque){
+    /* cartões: inclinação suave + brilho */
+    document.querySelectorAll(".item").forEach(function(c){
+      c.addEventListener("pointermove",function(e){
+        var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+        c.style.setProperty("--mx",(x*100).toFixed(1)+"%");c.style.setProperty("--my",(y*100).toFixed(1)+"%");
+        c.style.transform="perspective(900px) rotateX("+((.5-y)*6).toFixed(2)+"deg) rotateY("+((x-.5)*8).toFixed(2)+"deg) translateY(-6px)";
+      });
+      c.addEventListener("pointerleave",function(){c.style.transform=""});
+    });
+    /* botões magnéticos */
+    document.querySelectorAll(".btn").forEach(function(b){
+      b.addEventListener("pointermove",function(e){
+        var r=b.getBoundingClientRect();
+        b.style.transform="translate("+((e.clientX-r.left-r.width/2)*.18).toFixed(1)+"px,"+((e.clientY-r.top-r.height/2)*.28).toFixed(1)+"px)";
+      });
+      b.addEventListener("pointerleave",function(){b.style.transform=""});
+    });
+  }
+
+  /* transição suave entre páginas */
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a[href]");
+    if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.button||a.target==="_blank")return;
+    var h=a.getAttribute("href");
+    if(!/^[\w-]+\.html(#.*)?$/.test(h))return;
+    e.preventDefault();document.body.classList.add("saindo");
+    setTimeout(function(){location.href=h},380);
+  });
+  addEventListener("pageshow",function(e){if(e.persisted)document.body.classList.remove("saindo")});
+})();
+
+/* ===== MENU MOBILE: fecha ao tocar fora, em um link ou com Esc ===== */
+(function(){
+  var btn=document.getElementById("menuBtn"),nav=document.getElementById("menu");
+  if(!btn||!nav)return;
+  function fechar(){nav.classList.remove("aberto");btn.setAttribute("aria-expanded","false")}
+  document.addEventListener("click",function(e){
+    if(!nav.classList.contains("aberto"))return;
+    if(btn.contains(e.target))return;
+    if(!nav.contains(e.target)||e.target.closest("a"))fechar();
+  });
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")fechar()});
+  addEventListener("resize",function(){if(innerWidth>860)fechar()});
+})();
+</script>
+</body>
+</html>
