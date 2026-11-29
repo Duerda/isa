@@ -439,6 +439,14 @@ main p:not(.hero-kicker){ text-align:justify; }
   .hero .moldura{width:clamp(110px,40vw,134px);margin-left:11px}
   .hero .moldura::after{right:-5px;font-size:.4rem;letter-spacing:.05em}
 }
+
+
+/* Traço autoral: uma linha de relevo inspirada no território, sem substituir a marca. */
+.topo-pagina{position:relative;isolation:isolate}
+.hero::before,.topo-pagina::before{content:"";position:absolute;z-index:-1;top:12%;right:2%;bottom:auto;width:min(55vw,700px);height:min(37vw,310px);border:0;border-radius:0;box-shadow:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http://www.w3.org/2000/svg'%20viewBox%3D'0%200%20900%20280'%20fill%3D'none'%3E%3Cpath%20d%3D'M14%20247C110%20247%20139%20222%20206%20173L325%2080Q342%2067%20356%2086L449%20211Q462%20228%20480%20213L602%20116Q619%20103%20636%20119L728%20203Q743%20216%20761%20202L884%20112'%20stroke%3D'%23B4838B'%20stroke-width%3D'1.8'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%20stroke-opacity%3D'.72'/%3E%3C/svg%3E") center/100% 100% no-repeat;opacity:.34;pointer-events:none}
+@media(max-width:700px){
+ .hero::before,.topo-pagina::before{top:10%;right:0;width:100%;height:150px;opacity:.12}
+}
 </style>
 <script>document.documentElement.className+=" js"</script>
 </head>
