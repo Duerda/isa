@@ -449,13 +449,20 @@ main p:not(.hero-kicker){ text-align:justify; }
 }
 
 
-/* Atalho de agendamento: botão identificado em telas móveis, círculo discreto no desktop. */
+/* Agendamento no cabeçalho móvel; o atalho flutuante fica restrito ao desktop. */
+.header-agendar{display:none}
 .zap-flutuante .zap-label{display:none}
 @media(max-width:700px){
- body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
- .zap-flutuante{left:max(15px,env(safe-area-inset-left));right:max(15px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));width:auto;height:54px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 18px;border:1px solid rgba(255,255,255,.72);border-radius:8px;background:var(--coffee);color:#fffaf5;box-shadow:0 8px 22px rgba(56,39,31,.24)}
- .zap-flutuante svg{width:21px;height:21px;flex:none}
- .zap-flutuante .zap-label{display:inline;font:600 .9rem/1.2 var(--sans);letter-spacing:.01em}
+ .header-agendar{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:none;min-height:44px;padding:0 11px;border:1px solid rgba(255,255,255,.72);border-radius:6px;background:var(--coffee);color:#fffaf5;text-decoration:none;font:600 .82rem/1.1 var(--sans);white-space:nowrap;box-shadow:0 4px 12px rgba(56,39,31,.15)}
+ .header-agendar svg{width:18px;height:18px;flex:none}
+ .header-agendar:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+ .zap-flutuante{display:none}
+}
+@media(max-width:360px){
+ .header-agendar{gap:5px;padding-inline:7px;font-size:.72rem}
+ .header-agendar svg{width:16px;height:16px}
+ .header-agendar-extra{display:none}
+ .menu-btn{font-size:0;width:44px;padding-inline:8px;gap:0}
 }
 
 </style>
@@ -472,6 +479,7 @@ main p:not(.hero-kicker){ text-align:justify; }
       <span class="logo-slot monograma" aria-hidden="true">IR</span>
       <a class="logo" href="index.html">Dra. Izabella Rebello<small>Medicina do Esporte e Nutrologia Esportiva</small></a>
     </div>
+    <a class="header-agendar" href="https://wa.me/5521995201601?text=Ol%C3%A1%2C%20Dra.%20Izabella%21%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" data-whatsapp aria-label="Agendar consulta pelo WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6L3 21z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1.2-1.6-2.2-1.1-1 .9a5 5 0 0 1-2-2l.9-1-1.1-2.2z"/></svg><span>Agendar<span class="header-agendar-extra"> consulta</span></span></a>
     <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false"><span class="burger" aria-hidden="true"></span>Menu</button>
     <nav id="menu" aria-label="Principal">
       <ul>
