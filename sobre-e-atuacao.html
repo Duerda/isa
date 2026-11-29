@@ -1,3 +1,4 @@
+<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
@@ -12,7 +13,7 @@
 <title>Sobre mim e áreas de atuação | Dra. Izabella Rebello</title>
 <meta name="description" content="Conheça a trajetória, a formação e as áreas de atuação da Dra. Izabella Rebello: emagrecimento, hipertrofia, performance esportiva, saúde metabólica e mais.">
 <style>
-:root{--paper:#faf6f0;--surface:#fffdf9;--ink:#38271f;--body:#49382f;--muted:#635047;--coffee:#5a4032;--rose:#a66e77;--rose-soft:#ead7d5;--sage:#dfe7d9;--sage-dark:#465746;--sand:#eee3d9;--line:#d9c9bd;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Montserrat",Arial,sans-serif;--max:1160px;--shadow:0 18px 46px rgba(56,39,31,.09)}
+:root{--paper:#e9ded7;--surface:#fffdf9;--ink:#38271f;--body:#49382f;--muted:#635047;--coffee:#5a4032;--rose:#b4838b;--rose-soft:#d9b5b8;--sage:#c9d4c2;--sage-dark:#465746;--sand:#e9ded7;--line:#d9b5b8;--serif:"Playfair Display",Georgia,serif;--sans:"Montserrat",Arial,sans-serif;--max:1160px;--shadow:0 18px 46px rgba(56,39,31,.09)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:var(--paper);color:var(--body);font:400 16px/1.75 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -31,7 +32,7 @@ h3{font-size:1.65rem;line-height:1.16}
 p{margin:0 0 16px;color:var(--body);font-size:1rem;line-height:1.8;max-width:66ch}
 .suave{color:var(--muted)}
 /* Header / navegação */
-header{position:sticky;top:0;z-index:30;background:rgba(250,246,240,.97);border-bottom:1px solid rgba(90,64,50,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-top:env(safe-area-inset-top)}
+header{position:sticky;top:0;z-index:30;background:rgba(233,222,215,.97);border-bottom:1px solid rgba(90,64,50,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-top:env(safe-area-inset-top)}
 .nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .marca{display:flex;align-items:center;gap:14px;min-width:0}
 .logo-slot{width:52px;height:52px;display:grid;place-items:center;border-radius:50%;background:var(--coffee);color:#fff8f1;font:600 1rem var(--serif);letter-spacing:.06em;flex:none}
@@ -55,7 +56,7 @@ nav a.btn{padding:11px 20px}
 .eyebrow{margin:0 auto 14px;color:#794a53;font:700 .72rem/1.4 var(--sans);letter-spacing:.17em;text-align:center;text-transform:uppercase}
 /* Hero: layout editorial com retrato transparente */
 .hero{position:relative;padding:76px 0 72px;background:linear-gradient(115deg,#fbf8f3 0%,#fbf8f3 58%,#f4ece6 100%);overflow:hidden}
-.hero::before{content:"";position:absolute;width:440px;height:440px;right:-180px;top:-170px;border:1px solid rgba(166,110,119,.2);border-radius:50%;box-shadow:0 0 0 36px rgba(166,110,119,.035),0 0 0 72px rgba(166,110,119,.025);pointer-events:none}
+.hero::before{content:"";position:absolute;width:440px;height:440px;right:-180px;top:-170px;border:1px solid rgba(180,131,139,.2);border-radius:50%;box-shadow:0 0 0 36px rgba(180,131,139,.035),0 0 0 72px rgba(180,131,139,.025);pointer-events:none}
 .hero .dois{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(240px,.76fr);grid-template-areas:"title photo" "copy photo";column-gap:clamp(38px,7vw,92px);row-gap:17px;align-items:center}
 .hero h1{grid-area:title;max-width:19ch;text-align:left}
 .hero .moldura{grid-area:photo;justify-self:center;align-self:center;position:relative;width:min(100%,310px);margin:0}
@@ -74,7 +75,7 @@ nav a.btn{padding:11px 20px}
 .topo-pagina .dois{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(230px,.78fr);column-gap:clamp(38px,7vw,90px);row-gap:15px;align-items:center}
 .topo-pagina .dois>h1{grid-column:1;grid-row:1;text-align:left;max-width:17ch}
 .topo-pagina .dois>.moldura{grid-column:2;grid-row:1/span 2}
-.topo-pagina .dois>div:not(.moldura){grid-column:1;grid-row:2}
+.topo-pagina .dois>div:not(.moldura):not(.foto){grid-column:1;grid-row:2}
 .topo-pagina .dois>div:first-child:has(h1){grid-column:1;grid-row:1/span 2}
 .topo-pagina .dois>div>.foto{max-width:390px;aspect-ratio:4/3;border-radius:20px}
 .topo-pagina .dois>.foto{grid-column:2;grid-row:1/span 2;aspect-ratio:4/3;border-radius:20px;overflow:hidden}
@@ -97,7 +98,7 @@ section.alt.sal>.container>h2::after,section.alt.verde>.container>h2::after{back
 /* Cards e grades */
 .grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .grade.dois-col{grid-template-columns:repeat(2,minmax(0,1fr))}
-.item{position:relative;padding:26px 25px;background:var(--surface);border:1px solid rgba(166,110,119,.28);border-radius:18px;box-shadow:0 7px 22px rgba(56,39,31,.035);transition:transform .2s,box-shadow .2s}
+.item{position:relative;padding:26px 25px;background:var(--surface);border:1px solid rgba(180,131,139,.28);border-radius:18px;box-shadow:0 7px 22px rgba(56,39,31,.035);transition:transform .2s,box-shadow .2s}
 .item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
 .item h3{margin:0 0 10px;text-align:left;font-size:1.55rem;font-style:normal}
 .item p{max-width:none;margin:0;color:var(--body);font-size:.94rem;line-height:1.7;text-align:left;text-align-last:auto}
@@ -229,7 +230,7 @@ footer .assinatura{margin:0 auto 13px;color:var(--rose);font-size:2.45rem}
  .hero .credencial p{font-size:.87rem}
  .topo-pagina{padding:42px 0 48px}
  .topo-pagina .dois{display:grid;grid-template-columns:1fr;gap:20px}
- .topo-pagina .dois>h1,.topo-pagina .dois>div:not(.moldura),.topo-pagina .dois>.moldura,.topo-pagina .dois>.foto,.topo-pagina .dois>div:first-child:has(h1){grid-column:1;grid-row:auto}
+ .topo-pagina .dois>h1,.topo-pagina .dois>div:not(.moldura):not(.foto),.topo-pagina .dois>.moldura,.topo-pagina .dois>.foto,.topo-pagina .dois>div:first-child:has(h1){grid-column:1;grid-row:auto}
  .topo-pagina h1{font-size:clamp(2.25rem,8.8vw,3.05rem);text-align:left}
  .topo-pagina .moldura{width:min(58vw,225px);margin:0 auto}
  .topo-pagina .dois>.foto,.topo-pagina .dois>div>.foto{width:100%;max-width:none;aspect-ratio:4/3;margin:0;border-radius:17px}
@@ -330,7 +331,7 @@ section.alt.rosa{background:linear-gradient(135deg,#f0e4dc,#ead8d3)}
 .cta-final{background:radial-gradient(ellipse at 50% 0%,rgba(180,131,139,.18),transparent 60%),linear-gradient(130deg,#5a4032,#432e25)}
 .cta-final::before{content:"";position:absolute;left:50%;top:-230px;width:480px;height:340px;transform:translateX(-50%);border:1px solid rgba(217,181,184,.18);border-radius:250px 250px 0 0;pointer-events:none}
 .cta-final .container{z-index:1}
-footer{background:#eee3d9}
+footer{background:#e9ded7}
 :focus-visible{outline-color:#754752}
 @media(max-width:1020px){
  .hero .dois{grid-template-columns:minmax(0,1.08fr) minmax(270px,.82fr);column-gap:32px}
@@ -400,6 +401,44 @@ footer{background:#eee3d9}
 
 
 @media(max-width:700px){.zap-flutuante{transition:opacity .25s ease,transform .25s ease}.zap-flutuante.sobre-cta{opacity:0;pointer-events:none;transform:translateY(8px)}}
+
+/* Ajustes aprovados do briefing: identidade, alinhamento e responsividade */
+.logo{min-height:44px;}
+.contatos p a{display:inline-flex;align-items:center;min-height:44px;}
+.assinatura,footer .assinatura{color:#5A4032;}
+#menu a.btn{border-radius:6px;}
+h1,h2,h3{ text-align:center; margin-inline:auto; }
+.hero h1,.topo-pagina h1,.topo-pagina .dois>h1{ text-align:center; }
+main p:not(.hero-kicker){ text-align:justify; }
+.hero .dois>div>p,.topo-pagina .dois p{ text-align:justify; }
+.btn,.menu-btn{ border-radius:6px; }
+.logo{ white-space:normal; min-width:0; }
+.topo-pagina .dois>.foto{ grid-column:2; grid-row:1/span 2; border-radius:8px!important; }
+.topo-pagina .moldura .foto{ border-radius:190px 190px 14px 14px!important; }
+@media(max-width:700px){
+  header .nav{gap:12px}
+  .marca{flex:1;min-width:0;gap:10px}
+  .logo{font-size:1.1rem;line-height:1.08}
+  .logo small{max-width:100%;font-size:.43rem;line-height:1.25;letter-spacing:.07em;white-space:normal}
+  .menu-btn{flex:none;padding-inline:12px}
+  .topo-pagina .dois>.foto{grid-column:1;grid-row:auto;border-radius:8px!important}
+  .topo-pagina .moldura .foto{border-radius:160px 160px 14px 14px!important}
+  .hero .dois{display:flow-root;grid-template-columns:none;grid-template-areas:none}
+  .hero .moldura{float:right;width:clamp(120px,42vw,160px);margin:3px 0 12px 14px}
+  .hero .dois>div:not(.moldura){display:block}
+  .hero .dois>div>p{text-align:left}
+  .hero .botoes,.hero .credencial{clear:both}
+}
+@media(max-width:360px){
+  header .nav{gap:8px}
+  .marca{gap:8px}
+  .logo{font-size:1rem}
+  .logo-slot{width:42px;height:42px}
+  .menu-btn{padding-inline:9px;gap:7px}
+  .logo small{font-size:.4rem}
+  .hero .moldura{width:clamp(110px,40vw,134px);margin-left:11px}
+  .hero .moldura::after{right:-5px;font-size:.4rem;letter-spacing:.05em}
+}
 </style>
 <script>document.documentElement.className+=" js"</script>
 </head>
