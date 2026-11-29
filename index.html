@@ -460,6 +460,17 @@ main p:not(.hero-kicker){ text-align:justify; }
 @media(max-width:700px){
  .hero::before,.topo-pagina::before{top:10%;right:0;width:100%;height:150px;opacity:.12}
 }
+
+
+/* Atalho de agendamento: botão identificado em telas móveis, círculo discreto no desktop. */
+.zap-flutuante .zap-label{display:none}
+@media(max-width:700px){
+ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+ .zap-flutuante{left:max(15px,env(safe-area-inset-left));right:max(15px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));width:auto;height:54px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 18px;border:1px solid rgba(255,255,255,.72);border-radius:8px;background:var(--coffee);color:#fffaf5;box-shadow:0 8px 22px rgba(56,39,31,.24)}
+ .zap-flutuante svg{width:21px;height:21px;flex:none}
+ .zap-flutuante .zap-label{display:inline;font:600 .9rem/1.2 var(--sans);letter-spacing:.01em}
+}
+
 </style>
 <script>document.documentElement.className+=" js"</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Physician","name":"Dra. Izabella Rebello","url":"https://www.draizabellarebello.com.br","telephone":"+55 21 99520-1601","email":"rebelloizabella@gmail.com","sameAs":["https://instagram.com/dra.izabellarebello","https://www.tiktok.com/@izabella.rebello"],"address":[{"@type":"PostalAddress","streetAddress":"Av. Lúcio Meira, 670, Salas 609/519","addressLocality":"Teresópolis","addressRegion":"RJ","postalCode":"25953-007","addressCountry":"BR"},{"@type":"PostalAddress","streetAddress":"Centro Empresarial Barra Plaza, Loja 123","addressLocality":"Rio de Janeiro","addressRegion":"RJ","addressCountry":"BR"}]}</script>
@@ -605,7 +616,7 @@ main p:not(.hero-kicker){ text-align:justify; }
     <p>© <span id="ano"></span> Dra. Izabella Rebello. Desenvolvido por Vallore Advisor | Designer: Eduardo.</p>
   </div>
 </footer>
-<a class="zap-flutuante" href="https://wa.me/5521995201601?text=Ol%C3%A1%2C%20Dra.%20Izabella%21%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" data-whatsapp aria-label="Falar pelo WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6L3 21z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1.2-1.6-2.2-1.1-1 .9a5 5 0 0 1-2-2l.9-1-1.1-2.2z"/></svg></a>
+<a class="zap-flutuante" href="https://wa.me/5521995201601?text=Ol%C3%A1%2C%20Dra.%20Izabella%21%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" data-whatsapp aria-label="Agendar consulta pelo WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6L3 21z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1.2-1.6-2.2-1.1-1 .9a5 5 0 0 1-2-2l.9-1-1.1-2.2z"/></svg><span class="zap-label">Agendar consulta</span></a>
 
 <script>
 /* ===== CONFIGURAÇÃO ===== */
