@@ -419,6 +419,7 @@ footer a { color: var(--coffee); }
 }
 
 @media (max-width: 420px) {
+  .hero .dois { display: block; }
   header .logo small { display: none; }
   header .header-agendar {
     gap: 6px;
@@ -427,14 +428,14 @@ footer a { color: var(--coffee); }
   header .header-agendar .agendar-label-completo { display: none; }
   header .header-agendar .agendar-label-compacto { display: inline; }
   .hero .moldura {
-    float: none;
-    clear: both;
-    width: min(72vw, 230px);
-    margin: 12px auto 18px;
+    float: right;
+    clear: none;
+    width: clamp(120px, 38vw, 155px);
+    margin: 8px 0 12px 14px;
   }
   .hero .dois>div:not(.moldura) { display: block; }
   .hero .dois>div>p { text-align: left !important; }
-  .hero .botoes, .hero .credencial { clear: none; }
+  .hero .botoes, .hero .credencial { clear: both; }
 }
 
 @media (max-width: 360px) {
