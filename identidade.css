@@ -94,6 +94,7 @@ a:focus-visible, button:focus-visible {
   outline-offset: 3px;
 }
 .header-agendar { display: none; }
+.header-agendar .agendar-label-compacto { display: none; }
 .zap-flutuante { display: none !important; }
 
 h1, h2, h3 {
@@ -246,6 +247,11 @@ footer {
 footer a { color: var(--coffee); }
 
 @media (max-width: 1020px) {
+  html { scroll-padding-top: calc(72px + env(safe-area-inset-top)); }
+  header #menu {
+    max-height: calc(100vh - 72px - env(safe-area-inset-top));
+    max-height: calc(100dvh - 72px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  }
   header .header-agendar {
     display: inline-flex;
     flex: 0 0 auto;
@@ -269,6 +275,7 @@ footer a { color: var(--coffee); }
 
 @media (max-width: 700px) {
   body { padding-bottom: 0 !important; }
+  html { scroll-padding-top: calc(76px + env(safe-area-inset-top)); }
   header .nav {
     min-height: 76px;
     gap: 9px;
@@ -338,6 +345,8 @@ footer a { color: var(--coffee); }
     margin-left: 0;
     border-color: rgba(90, 56, 39, .16);
     background: #fbf3ee;
+    max-height: calc(100vh - 76px - env(safe-area-inset-top));
+    max-height: calc(100dvh - 76px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
   }
   header nav#menu a { min-height: 48px; }
   header nav#menu a.btn.principal { justify-content: center; }
@@ -388,9 +397,44 @@ footer a { color: var(--coffee); }
     border-radius: 24px 24px 0 0;
   }
   main section h2 { font-size: clamp(2.25rem, 7vw, 3rem); }
+  main .pagina p:not(.hero-kicker):not(.eyebrow):not(.tag):not(.assinatura) {
+    text-align: left;
+    text-align-last: auto;
+    hyphens: auto;
+  }
+  main .pagina .cta-final p:not(.hero-kicker):not(.eyebrow):not(.tag):not(.assinatura) {
+    text-align: center;
+    text-align-last: center;
+  }
   .item { padding: 22px !important; }
   .cta-final { padding: 52px 0 !important; }
+  .rodape-nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 8px 6px;
+  }
   .zap-flutuante { display: none !important; }
+}
+
+@media (max-width: 420px) {
+  header .logo small { display: none; }
+  header .header-agendar {
+    gap: 6px;
+    padding-inline: 9px;
+  }
+  header .header-agendar .agendar-label-completo { display: none; }
+  header .header-agendar .agendar-label-compacto { display: inline; }
+  .hero .moldura {
+    float: none;
+    clear: both;
+    width: min(72vw, 230px);
+    margin: 12px auto 18px;
+  }
+  .hero .dois>div:not(.moldura) { display: block; }
+  .hero .dois>div>p { text-align: left !important; }
+  .hero .botoes, .hero .credencial { clear: none; }
 }
 
 @media (max-width: 360px) {
@@ -403,7 +447,6 @@ footer a { color: var(--coffee); }
     font-size: 1.15rem;
   }
   header .logo { font-size: 1rem; }
-  header .logo small { display: none; }
   header .header-agendar {
     gap: 5px;
     padding-inline: 7px;
