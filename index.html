@@ -698,6 +698,18 @@ body.home-index #home .hero .hero-callout em {
   color: var(--hero-rose);
   font: italic 500 1.12em/1 var(--serif);
 }
+@media (min-width: 761px) {
+  body.home-index #home .hero .container.dois.hero-layout {
+    grid-template-columns: minmax(0, 1.08fr) minmax(285px, .84fr);
+    grid-template-areas: "kicker photo" "title photo" "copy photo";
+  }
+  body.home-index #home .hero .moldura {
+    grid-area: photo;
+    justify-self: end;
+    align-self: center;
+  }
+  body.home-index #home .hero .hero-copy { grid-area: copy; }
+}
 @keyframes homeEditorialRise {
   from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: translateY(0); }
@@ -808,6 +820,23 @@ body.home-index #home .hero .hero-callout { animation: homeEditorialRise .72s ea
   body.home-index #home .hero .hero-callout { grid-template-columns: 27px 1px minmax(0, 1fr); gap: 10px; padding-inline: 13px; }
   body.home-index #home .hero .hero-callout-icon { width: 27px; height: 27px; }
   body.home-index #home .hero .hero-copy .botoes .btn { padding-inline: 7px; font-size: .67rem; }
+}
+@media (max-width: 760px) {
+  body.home-index #home .hero .container.dois.hero-layout {
+    display: block;
+  }
+  body.home-index #home .hero .moldura {
+    float: right;
+    width: clamp(118px, 38vw, 166px);
+    margin: 5px 0 12px 16px;
+  }
+  body.home-index #home .hero .hero-copy {
+    display: block;
+  }
+  body.home-index #home .hero .hero-copy .botoes,
+  body.home-index #home .hero .hero-copy .credencial {
+    clear: both;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   body.home-index #home .hero *,
