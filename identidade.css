@@ -648,4 +648,24 @@ header .header-agendar { border-radius: 8px; }
     max-width: 17ch;
     margin-inline: auto;
   }
+
+  /* O footer já possui seu próprio respiro; não deixar uma faixa vazia depois dele. */
+  body { padding-bottom: 0 !important; }
+
+  /* Planos: cartões contínuos e fáceis de comparar no fluxo vertical. */
+  #atendimento-e-planos .grade.planos { gap: 16px; }
+  #atendimento-e-planos .grade.planos > .item,
+  #atendimento-e-planos .grade.planos > .item:first-child {
+    padding: 22px 18px !important;
+    border: 1px solid rgba(180, 131, 139, .25) !important;
+    border-radius: 16px !important;
+    background: rgba(255, 253, 249, .86) !important;
+    box-shadow: 0 8px 24px rgba(56, 39, 31, .045) !important;
+  }
+  #atendimento-e-planos .grade.planos > .item:first-child {
+    background: rgba(233, 222, 215, .58) !important;
+  }
+  #atendimento-e-planos .grade.planos > .item:not(:first-child) .botoes {
+    padding-top: 14px;
+  }
 }
