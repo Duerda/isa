@@ -442,6 +442,14 @@ main p:not(.hero-kicker){ text-align:justify; }
   .hero .moldura::after{right:-5px;font-size:.4rem;letter-spacing:.05em}
 }
 
+/* O texto do topo precisa crescer naturalmente antes de ser alinhado ao retrato. */
+.topo-pagina .dois>div:first-child:has(>h1){align-self:start}
+.topo-pagina .dois>div:first-child>h1{display:block;margin:0 0 30px;line-height:1.08}
+.topo-pagina .dois>div:first-child>p{display:block;position:relative;z-index:1}
+@media(max-width:700px){
+  .topo-pagina .dois>div:first-child>h1{margin-bottom:24px}
+}
+
 
 /* Traço autoral: uma linha de relevo inspirada no território, sem substituir a marca. */
 .topo-pagina{position:relative;isolation:isolate}
