@@ -589,11 +589,14 @@ header .header-agendar { border-radius: 8px; }
   }
   .hero .dois > div:not(.moldura) > p { text-align: left !important; }
   .hero .botoes, .hero .credencial { clear: both; }
-  .topo-pagina .dois p { text-align: justify !important; }
+  .topo-pagina .dois p {
+    text-align: left !important;
+    text-align-last: auto !important;
+  }
   main .pagina p:not(.hero-kicker):not(.eyebrow):not(.tag):not(.assinatura) {
-    text-align: justify;
+    text-align: left;
     text-align-last: left;
-    hyphens: auto;
+    hyphens: none;
   }
   main .pagina .cta-final p:not(.hero-kicker):not(.eyebrow):not(.tag):not(.assinatura) {
     text-align: center;
@@ -602,6 +605,8 @@ header .header-agendar { border-radius: 8px; }
   main section.pilares { margin-top: 0; border-radius: 0; }
   header .header-agendar { border-radius: 8px; }
   #contato .contatos { grid-template-columns: 1fr; }
+  h1, h2, h3 { text-wrap: balance; }
+  .item { scroll-margin-top: 92px; }
 }
 @media (max-width: 420px) {
   .hero .moldura { width: clamp(120px, 38vw, 155px); }
@@ -626,5 +631,21 @@ header .header-agendar { border-radius: 8px; }
   #atendimento-e-planos .topo-pagina .dois > .foto {
     width: min(78vw, 270px);
     margin: 2px auto 0;
+  }
+}
+
+/* Leitura confortável em telas estreitas: mais presença nos CTAs sem apertar o layout. */
+@media (max-width: 700px) {
+  body.home-index #home .hero .hero-copy .botoes .btn {
+    min-height: 48px;
+    font-size: .76rem;
+    letter-spacing: 0;
+  }
+  body.home-index #home .hero .hero-copy .botoes .btn.principal {
+    font-size: .8rem;
+  }
+  section h2, section > .container > h2 {
+    max-width: 17ch;
+    margin-inline: auto;
   }
 }
