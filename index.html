@@ -559,16 +559,16 @@ body.home-index #home .hero .moldura {
   position: relative;
   justify-self: center;
   align-self: center;
-  width: min(100%, 410px);
-  margin: 0;
+  width: min(100%, 360px);
+  margin: clamp(6px, 2vw, 22px) 0 0;
 }
 body.home-index #home .hero .moldura::before {
   content: "";
   position: absolute;
   z-index: 0;
-  top: 1%; right: -3.5%; bottom: 7%; left: 8%;
+  top: 3%; right: -4%; bottom: 2%; left: 4%;
   border: 1px solid rgba(166, 109, 117, .4);
-  border-radius: 48% 48% 18px 18px;
+  border-radius: 48% 48% 16px 16px;
   transform: translate(12px, 9px);
   pointer-events: none;
 }
@@ -577,10 +577,10 @@ body.home-index #home .hero .moldura > .foto {
   position: relative;
   z-index: 1;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 2 / 3;
   overflow: hidden;
   border: 1px solid rgba(166, 109, 117, .19);
-  border-radius: 48% 48% 17px 17px;
+  border-radius: 48% 48% 14px 14px;
   background: linear-gradient(150deg, #f1e4df 0%, #eadbd4 56%, #e8e9df 100%);
   box-shadow: 0 24px 55px rgba(56, 37, 29, .12), inset 0 0 0 7px rgba(255, 249, 244, .32);
   isolation: isolate;
@@ -759,15 +759,15 @@ body.home-index #home .hero .hero-callout { animation: homeEditorialRise .72s ea
   }
   body.home-index #home .hero .moldura {
     justify-self: center;
-    width: clamp(230px, 72%, 300px);
+    width: clamp(205px, 64%, 270px);
     margin: 2px auto 5px;
   }
   body.home-index #home .hero .moldura::before {
-    right: -3%; bottom: 6%; left: 7%; transform: translate(9px, 7px);
+    right: -3%; bottom: 2%; left: 5%; transform: translate(8px, 7px);
   }
   body.home-index #home .hero .moldura > .foto {
-    aspect-ratio: 4 / 5;
-    border-radius: 48% 48% 15px 15px;
+    aspect-ratio: 2 / 3;
+    border-radius: 48% 48% 12px 12px;
   }
   body.home-index #home .hero .hero-copy { align-items: stretch; }
   body.home-index #home .hero .hero-copy > p {
