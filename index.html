@@ -507,7 +507,7 @@ body.home-index #home .hero {
   padding: clamp(54px, 6.5vw, 86px) 0 clamp(52px, 6vw, 76px);
   overflow: hidden;
   isolation: isolate;
-  background: linear-gradient(118deg, var(--hero-paper) 0%, var(--hero-paper) 47%, var(--hero-beige) 100%);
+  background: radial-gradient(circle at 78% 28%, rgba(235, 217, 208, .34), transparent 30%), linear-gradient(118deg, var(--hero-paper) 0%, var(--hero-paper) 47%, var(--hero-beige) 100%);
 }
 body.home-index #home .hero::before {
   top: 9%; right: 4%; width: min(52vw, 620px); height: min(34vw, 330px);
@@ -590,7 +590,7 @@ body.home-index #home .hero .moldura > .foto {
   border: 1px solid rgba(166, 109, 117, .19);
   border-radius: 48% 48% 14px 14px;
   background: linear-gradient(150deg, #f1e4df 0%, #eadbd4 56%, #e8e9df 100%);
-  box-shadow: 0 24px 55px rgba(56, 37, 29, .12), inset 0 0 0 7px rgba(255, 249, 244, .32);
+  box-shadow: 0 26px 60px rgba(56, 37, 29, .14), 0 8px 18px rgba(166, 109, 117, .08), inset 0 0 0 7px rgba(255, 249, 244, .32);
   isolation: isolate;
 }
 body.home-index #home .hero .moldura > .foto::before { content: none; display: none; }
@@ -619,7 +619,7 @@ body.home-index #home .hero .hero-copy > p {
   margin: 0;
   color: #59463d;
   font: 400 clamp(.96rem, 1.12vw, 1.06rem)/1.85 var(--sans);
-  letter-spacing: 0;
+  letter-spacing: -.006em;
   text-align: left !important;
   text-transform: none;
   hyphens: none;
@@ -643,7 +643,7 @@ body.home-index #home .hero .hero-copy .botoes .btn.principal {
   background: var(--hero-brown);
   border-color: var(--hero-brown);
   color: #fff9f4;
-  box-shadow: 0 8px 20px rgba(84, 57, 45, .14);
+  box-shadow: 0 10px 24px rgba(84, 57, 45, .17);
 }
 body.home-index #home .hero .hero-copy .botoes .btn:hover {
   transform: translateY(-2px);
