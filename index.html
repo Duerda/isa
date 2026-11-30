@@ -485,6 +485,14 @@ body.home-index header .logo-slot.monograma {
   border: 1px solid rgba(255, 249, 244, .68);
   box-shadow: 0 0 0 1px rgba(166, 109, 117, .2), inset 0 0 0 1px rgba(255, 255, 255, .14);
 }
+body.home-index header .logo {
+  white-space: nowrap;
+  letter-spacing: .01em;
+}
+body.home-index header .logo small {
+  white-space: nowrap;
+  letter-spacing: .08em;
+}
 body.home-index header .header-agendar,
 body.home-index header nav .btn.principal {
   transition: transform .22s ease, box-shadow .22s ease, background-color .22s ease;
@@ -604,6 +612,7 @@ body.home-index #home .hero .hero-copy {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  margin-top: clamp(10px, 1.5vw, 18px);
 }
 body.home-index #home .hero .hero-copy > p {
   max-width: 58ch;
