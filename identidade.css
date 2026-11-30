@@ -213,9 +213,14 @@ main section h2 {
 }
 .item, .pilar, .passo, .lugar {
   border-color: rgba(185, 128, 130, .25) !important;
-  border-radius: 8px !important;
+  border-radius: 16px !important;
   background: rgba(255, 250, 246, .86) !important;
-  box-shadow: 0 10px 30px rgba(73, 48, 37, .055) !important;
+  box-shadow: 0 12px 32px rgba(73, 48, 37, .06) !important;
+  transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease;
+}
+.item:hover, .pilar:hover, .passo:hover, .lugar:hover {
+  border-color: rgba(185, 128, 130, .42) !important;
+  box-shadow: 0 18px 38px rgba(73, 48, 37, .09) !important;
 }
 .item { padding: 28px !important; }
 .item h3, .pilar h3, .passo h3, .lugar h3 {
