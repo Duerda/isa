@@ -596,3 +596,25 @@ header .header-agendar { border-radius: 8px; }
 @media (max-width: 420px) {
   .hero .moldura { width: clamp(120px, 38vw, 155px); }
 }
+
+/* Atendimento: retrato circular no mobile, com o rosto centralizado e sem corte agressivo. */
+#atendimento-e-planos .topo-pagina .dois > .foto {
+  width: min(100%, 310px);
+  aspect-ratio: 1;
+  justify-self: center;
+  overflow: hidden;
+  border-radius: 50% !important;
+  box-shadow: 0 14px 34px rgba(56, 37, 29, .12);
+}
+#atendimento-e-planos .topo-pagina .dois > .foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 38%;
+}
+@media (max-width: 700px) {
+  #atendimento-e-planos .topo-pagina .dois > .foto {
+    width: min(78vw, 270px);
+    margin: 2px auto 0;
+  }
+}
